@@ -1,0 +1,6 @@
+{
+  "name": "TUMPA CITY",
+  "description": "Premium smart-city urban intelligence, sustainability metrics, and interactive real-time management dashboard for Tumpa City.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
